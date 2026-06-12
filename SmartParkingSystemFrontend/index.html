@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Parking System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header class="header">
+        <h1><i class="fas fa-parking"></i> Smart Parking System</h1>
+        <p>Efficient. Automated. Intelligent.</p>
+    </header>
+
+    <!-- Park Vehicle -->
+    <div class="card">
+        <h2><i class="fas fa-car"></i> Park Vehicle</h2>
+
+        <label>Vehicle Type</label>
+        <select id="vehicleType">
+            <option value="Car">Car</option>
+            <option value="Bike">Bike</option>
+            <option value="Truck">Truck</option>
+        </select>
+
+        <label>Vehicle Number</label>
+        <input type="text" id="vehicleNumber" placeholder="Enter vehicle number">
+
+        <label>Owner Name</label>
+        <input type="text" id="ownerName" placeholder="Enter owner name">
+
+        <button class="btn primary" onclick="parkVehicle()">
+            <i class="fas fa-square-parking"></i> Park Vehicle
+        </button>
+    </div>
+
+    <!-- Operations -->
+    <div class="card">
+        <h2><i class="fas fa-cogs"></i> Operations</h2>
+
+        <label>Vehicle Number</label>
+        <input type="text" id="operationVehicleNumber" placeholder="Enter vehicle number">
+
+        <div class="button-group">
+            <button class="btn danger" onclick="removeVehicle()">
+                <i class="fas fa-car-side"></i> Remove Vehicle
+            </button>
+
+            <button class="btn warning" onclick="searchVehicle()">
+                <i class="fas fa-search"></i> Search Vehicle
+            </button>
+
+            <button class="btn success" onclick="showAvailableSlots()">
+                <i class="fas fa-list"></i> Available Slots
+            </button>
+
+            <button class="btn info" onclick="displayVehicles()">
+                <i class="fas fa-car"></i> Parked Vehicles
+            </button>
+        </div>
+    </div>
+
+    <!-- Parking Fee Calculator -->
+    <div class="card">
+        <h2><i class="fas fa-indian-rupee-sign"></i> Parking Fee Calculator</h2>
+
+        <label>Vehicle Type</label>
+        <select id="feeVehicleType">
+            <option value="Car">Car</option>
+            <option value="Bike">Bike</option>
+            <option value="Truck">Truck</option>
+        </select>
+
+        <label>Parking Duration (Hours)</label>
+        <input type="number" id="parkingHours" placeholder="Enter number of hours" min="1">
+
+        <button class="btn primary" onclick="calculateFee()">
+            <i class="fas fa-calculator"></i> Calculate Fee
+        </button>
+
+        <div id="feeOutput" class="fee-display">
+            Parking Fee: ₹0
+        </div>
+    </div>
+
+    <!-- Output Console -->
+    <div class="card">
+        <h2><i class="fas fa-terminal"></i> System Output</h2>
+        <div id="output" class="console">
+            <p>System ready...</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Smart Parking System | Developed for Academic Submission</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

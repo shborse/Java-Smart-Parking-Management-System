@@ -1,0 +1,166 @@
+/* Global Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    color: #333;
+}
+
+/* Container */
+.container {
+    width: 60%;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    color: #1d2671;
+}
+
+.header p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Cards */
+.card {
+    background: #f9f9ff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #1d2671;
+}
+
+/* Form Elements */
+label {
+    font-weight: 600;
+    display: block;
+    margin-top: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Buttons */
+.btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.button-group .btn {
+    margin-top: 10px;
+}
+
+/* Button Colors */
+.primary {
+    background: #1d2671;
+    color: white;
+}
+
+.primary:hover {
+    background: #0f1550;
+}
+
+.success {
+    background: #28a745;
+    color: white;
+}
+
+.success:hover {
+    background: #1e7e34;
+}
+
+.danger {
+    background: #dc3545;
+    color: white;
+}
+
+.danger:hover {
+    background: #b02a37;
+}
+
+.info {
+    background: #17a2b8;
+    color: white;
+}
+
+.info:hover {
+    background: #117a8b;
+}
+
+/* Console Output */
+.console {
+    background: #111;
+    color: #00ff88;
+    padding: 15px;
+    height: 180px;
+    overflow-y: auto;
+    border-radius: 8px;
+    font-family: monospace;
+    font-size: 14px;
+}
+
+/* Parking Fee Display */
+.fee-display {
+    margin-top: 15px;
+    padding: 12px;
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    border-left: 5px solid #1d2671;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #0d47a1;
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+    }
+}
+/* Warning Button */
+.warning {
+    background: #ffc107;
+    color: #000;
+}
+
+.warning:hover {
+    background: #e0a800;
+}
